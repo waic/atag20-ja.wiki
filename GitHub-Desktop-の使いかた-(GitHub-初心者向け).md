@@ -10,7 +10,7 @@ Mac 版と Windows 版があるので、お好きなほうをインストール�
 
 ## GitHub 的な流れを理解する
 
-(図)
+<img src="https://github.com/waic/atag20-ja/wiki/images/flow.png" alt="" />
 
 1. GitHub リポジトリ (https://github.com/waic/atag20-ja) に置いてあるファイル一式 (マスター) を、自分のローカルにコピーする。(**クローン**)
 2. ローカルのクローンに対して、自分の作業用に**ブランチ**を切る。
