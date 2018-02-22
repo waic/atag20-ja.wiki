@@ -4,6 +4,7 @@
 
 ## 本編パートA
 畠山さん (レビュー: 四方田さん)
+
 翻訳作業完了: [PR#8](https://github.com/waic/atag20-ja/pull/8)
 
 ## 本編パートB
