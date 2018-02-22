@@ -1,7 +1,5 @@
 コマンドラインが怖い人のための、GUI アプリ (GitHub Desktop) を使った作業マニュアルです。
 
-//作りかけです。
-
 ## GitHub Desktop をインストールする
 
 - [GitHub Desktop](https://desktop.github.com/)
@@ -34,7 +32,7 @@ GitHub の「waic/atag20-ja」リポジトリにある、「Clone or download」
 
 <img src="https://github.com/waic/atag20-ja/wiki/images/step2.png" alt="GitHub Desktop でブランチを切る" />
 
-GitHub Desktop の「ブランチ」ボタンを押して、ブランチを作ります。その際、任意でブランチ名を付けてください。
+GitHub Desktop の「ブランチ」ボタン (枝分かれしている感じのアイコン) を押して、ブランチを作ります。その際、任意でブランチ名を付けてください。
 
 **もしブランチを切らないと、マスターに対して直接編集を加えることになってしまうので、注意しましょう！**
 
