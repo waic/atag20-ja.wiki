@@ -1,3 +1,5 @@
+※issueで管理することにしたため、最新の状態は[issue](https://github.com/waic/atag20-ja/issues?q=is%3Aissue+is%3Aopen+label%3A%E7%BF%BB%E8%A8%B3%E4%BD%9C%E6%A5%AD)を参照してください。
+
 # 分担
 ## 冒頭部分
 遠藤さん (レビュー: 畠山さん)
