@@ -5,6 +5,8 @@
 遠藤さん (レビュー: 土屋さん)
 
 翻訳作業完了: [PR#11](https://github.com/waic/atag20-ja/pull/11)
+レビュー完了: [Issue #12](https://github.com/waic/atag20-ja/issues/12) および [PR#11](https://github.com/waic/atag20-ja/pull/11)
+
 
 ## 本編パートA
 畠山さん (レビュー: 四方田さん)
@@ -39,4 +41,3 @@ https://docs.google.com/spreadsheets/u/1/d/16nKry25rbxqRXPcuKlaenzPvt3pRDfwKAhjF
 - 適切な日本語になっているか
 - WCAG本体の用語とそろっているか
 - 他の箇所と用語がそろっているか (ATAGの用語集、および他の翻訳者が訳した個所)
-
