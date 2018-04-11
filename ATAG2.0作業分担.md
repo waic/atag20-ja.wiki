@@ -4,8 +4,8 @@
 ## 冒頭部分
 遠藤さん (レビュー: 土屋さん)
 
-翻訳作業完了: [PR#11](https://github.com/waic/atag20-ja/pull/11)
-レビュー完了: [Issue #12](https://github.com/waic/atag20-ja/issues/12) および [PR#11](https://github.com/waic/atag20-ja/pull/11)
+- 翻訳作業完了: [PR#11](https://github.com/waic/atag20-ja/pull/11)
+- レビュー完了 (土屋): [Issue #12](https://github.com/waic/atag20-ja/issues/12) および [PR#11](https://github.com/waic/atag20-ja/pull/11)
 
 
 ## 本編パートA
