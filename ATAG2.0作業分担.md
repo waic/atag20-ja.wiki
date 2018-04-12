@@ -17,7 +17,7 @@
 吉村さん (レビュー: 土屋さん)
 
 - 翻訳作業完了: [PR#20](https://github.com/waic/atag20-ja/pull/20)
-- - レビュー完了 (土屋): [Issue #14](https://github.com/waic/atag20-ja/issues/14) および [PR#20](https://github.com/waic/atag20-ja/pull/20)
+- レビュー完了 (土屋): [Issue #14](https://github.com/waic/atag20-ja/issues/14) および [PR#20](https://github.com/waic/atag20-ja/pull/20)
 
 ## 適合（446〜476）
 四方田さん (レビュー: もんどさん)
