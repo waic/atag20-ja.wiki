@@ -6,7 +6,7 @@
 
 - 翻訳作業完了: [PR#11](https://github.com/waic/atag20-ja/pull/11)
 - レビュー完了 (土屋): [Issue #12](https://github.com/waic/atag20-ja/issues/12) および [PR#11](https://github.com/waic/atag20-ja/pull/11)
-- 再コミットおよび再レビュー完了。マージ可能。
+- 再コミットおよび再レビュー完了。マージ完了。
 
 
 ## 本編パートA
