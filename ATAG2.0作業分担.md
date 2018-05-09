@@ -36,7 +36,7 @@
 桝田さん (レビュー: 千田さん)
 
 ## 付録A〜C（687〜777）
-千田さん (レビュー: 遠藤さん)
+~~千田さん~~ 四方田さん (レビュー: 遠藤さん)
 
 # 参考 (四方田さん作成の分担用スプレッドシート)
 https://docs.google.com/spreadsheets/u/1/d/16nKry25rbxqRXPcuKlaenzPvt3pRDfwKAhjFD8V_M8U/
