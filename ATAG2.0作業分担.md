@@ -39,7 +39,7 @@
 ~~千田さん~~ 四方田さん (レビュー: 遠藤さん)
 
 - 翻訳作業完了（担当：四方田さん）: [PR#21](https://github.com/waic/atag20-ja/pull/21)
-- レビュー中（担当：遠藤）
+- レビュー完了（担当：遠藤）
 
 # 参考 (四方田さん作成の分担用スプレッドシート)
 https://docs.google.com/spreadsheets/u/1/d/16nKry25rbxqRXPcuKlaenzPvt3pRDfwKAhjFD8V_M8U/
