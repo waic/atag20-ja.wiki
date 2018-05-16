@@ -28,10 +28,8 @@
 
 ## 付録A〜C（508〜597）
 土屋さん (レビュー: 遠藤さん)
-
-翻訳作業完了 (土屋):
--  [PR#10](https://github.com/waic/atag20-ja/pull/10/)
-- レビュー完了（担当：遠藤）[Issue #14](https://github.com/waic/atag20-ja/issues/14) および [PR#10](https://github.com/waic/atag20-ja/pull/10)
+- 翻訳作業完了 (土屋): [PR#10](https://github.com/waic/atag20-ja/pull/10/)
+- レビュー完了（担当：遠藤）[Issue #17](https://github.com/waic/atag20-ja/issues/17) および [PR#10](https://github.com/waic/atag20-ja/pull/10)
 
 ## 付録A〜C（598〜687）
 桝田さん (レビュー: 千田さん)
